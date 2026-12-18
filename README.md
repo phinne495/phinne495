@@ -2,19 +2,19 @@
 
 Начинающий аналитик данных с практическим опытом в e-commerce и аналитике продаж на Wildberries.
 
-Сейчас завершаю обучение по направлению «Аналитик данных» и ищу первую позицию Junior Data Analyst, BI Analyst.
+Прошёл обучение по программе «Аналитик данных» в Яндекс Практикуме. Ищу первую позицию Junior Data Analyst или BI Analyst.
 
 ## Чем занимаюсь
 
 - Анализирую продажи, воронки, конверсию, unit-экономику и маркетинговые метрики
 - Работаю с SQL, Python и BI-инструментами
-- Формирую гипотезы и проведение A/B тестов, провожу исследовательский анализ данных и визуализирую результаты
+- Формулирую гипотезы, провожу A/B-тесты и исследовательский анализ данных, визуализирую результаты
 - Развиваюсь в продуктовой, коммерческой и e-commerce аналитике
 
 ## Стек
 
 **SQL и базы данных:** SQL, PostgreSQL, MySQL  
-**Python:** Python, pandas, NumPy, seaborn, Matplotlib, scipy/statsmodels Jupyter Notebook  
+**Python:** Python, pandas, NumPy, seaborn, Matplotlib, scipy, statsmodels, Jupyter Notebook  
 **BI и визуализация:** DataLens, Power BI, Excel  
 **Аналитика:** EDA, предобработка данных, воронка продаж, unit-экономика, маркетинговые метрики, A/B-тестирование
 
@@ -32,6 +32,8 @@
 ## Портфолио 
 - [Проект EDA Яндекс Афиши и проверка гипотез](https://github.com/phinne495/yandex_afisha_a-b_tests_eda)
 - [Проект Анализ продаж, клиентов и ассортимента в Power BI](https://github.com/phinne495/power-bi-sales-dashboard)
+- [Проверка гипотез в Python и результаты А/Б-теста](https://github.com/phinne495/yandex_knigi_ab_test)
+- 
 ## Цель
 
 Ищу возможность начать карьеру в аналитике данных и применять технические навыки вместе с практическим пониманием e-commerce и бизнес-метрик.
@@ -40,3 +42,4 @@
 
 - GitHub: [@phinne495](https://github.com/phinne495)
  [HH.ru — мое резюме](https://hh.ru/resume/bbbcc034ff026beb200039ed1f333436766856)
+- tg: @phinne495
